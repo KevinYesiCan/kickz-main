@@ -1,0 +1,7 @@
+{
+  "/api/search/log/route": "app/api/search/log/route.js",
+  "/api/search/rank/route": "app/api/search/rank/route.js",
+  "/api/search/top/route": "app/api/search/top/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
